@@ -221,6 +221,15 @@
 
   cracker.onclick = pull;
   $("again").onclick = newCracker;
+  // Can't wait? Pretend the 30 seconds are already up
+  $("skip").onclick = () => {
+    if (!current || !after.hidden) return;
+    current.at = Date.now() - PUNCHLINE_AFTER * 1000;
+    save("current", current);
+    wakeAudio();
+    tick();
+    $("punchline").focus({ preventScroll: true });
+  };
 
   // ---- Scores out of 10 ----
   const pressScore = (score) => {

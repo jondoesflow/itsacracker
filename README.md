@@ -1,6 +1,6 @@
 # Really Bad Christmas Crackers
 
-One page. Click the cracker, get a terrible joke, wait 30 seconds for the punchline.
+One page. Click the cracker, get a terrible joke, wait 30 seconds for the punchline (or skip the wait).
 A new cracker turns up after 2 minutes, or sooner if you ask for one.
 
 ## Add a joke
