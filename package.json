@@ -1,0 +1,12 @@
+{
+  "name": "really-bad-crackers",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "netlify dev",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.15"
+  }
+}

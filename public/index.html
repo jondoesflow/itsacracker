@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Really Bad Christmas Crackers</title>
+  <meta name="description" content="Pull a cracker, get a truly terrible Christmas joke, then wait 30 seconds for the punchline.">
+  <meta name="theme-color" content="#e3122d">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/titan-one.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- The drawings. Each one is used further down the page. -->
+<svg class="drawings" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="stripes" width="56" height="56" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <rect width="56" height="56" fill="#0aa24f"/><rect width="24" height="56" fill="#fff"/>
+    </pattern>
+    <clipPath id="handle"><path d="M14 44 46 62 18 84 48 106 18 130 48 154 18 176 46 198 14 216C90 214 150 178 206 156V104C150 82 90 46 14 44Z"/></clipPath>
+
+    <!-- Half a cracker: the other half is this one flipped over -->
+    <g id="half">
+      <g clip-path="url(#handle)">
+        <rect width="210" height="260" fill="#ffd21f"/>
+        <path d="M206 112 30 70M206 122 40 108M206 138 40 152M206 148 30 190" stroke="#f59a00" stroke-width="6"/>
+        <path d="M78 30V230" stroke="#e8447f" stroke-width="20"/>
+      </g>
+      <path d="M400 34H252C232 34 222 72 206 100V160C222 188 232 226 252 226H400L416 202 400 178 416 154 400 130 416 106 400 82 416 58Z" fill="url(#stripes)"/>
+      <path d="M252 34C232 34 222 72 206 100V160C222 188 232 226 252 226H282V34Z" fill="#ffd21f"/>
+      <path d="M282 34V226" stroke="#e8447f" stroke-width="12"/>
+      <path d="M234 200H400L416 202 400 226H252C244 226 238 214 234 200Z" fill="#3a0710" opacity=".14"/>
+      <rect x="194" y="96" width="24" height="68" rx="11" fill="#e8447f"/>
+    </g>
+
+    <g id="elf-body">
+      <path d="M22 178C22 146 40 134 70 134S118 146 118 178Z" fill="var(--hat)"/>
+      <path d="M34 142 46 160 58 146 70 164 82 146 94 160 106 142C96 134 84 132 70 132S44 134 34 142Z" fill="var(--trim)"/>
+      <path d="M30 88C10 84 2 70 0 58 14 60 28 66 36 76ZM110 88C130 84 138 70 140 58 126 60 112 66 104 76Z" fill="var(--skin)"/>
+      <ellipse cx="70" cy="96" rx="42" ry="42" fill="var(--skin)"/>
+      <circle cx="42" cy="106" r="9" fill="#ff5b5b" opacity=".5"/><circle cx="98" cy="106" r="9" fill="#ff5b5b" opacity=".5"/>
+      <path d="M26 74C28 36 56 14 96 4 92 14 112 44 114 74Z" fill="var(--hat)"/>
+      <rect x="20" y="64" width="100" height="18" rx="9" fill="var(--trim)"/>
+      <circle cx="98" cy="8" r="9" fill="#ffd21f"/>
+      <circle cx="70" cy="102" r="6" fill="#e0503f"/>
+    </g>
+    <symbol id="elf-wink" viewBox="-6 -8 152 188">
+      <use href="#elf-body"/>
+      <circle cx="54" cy="93" r="5.5" fill="#3a0710"/>
+      <path d="M78 94Q87 86 96 94" fill="none" stroke="#3a0710" stroke-width="4" stroke-linecap="round"/>
+      <path d="M50 114Q70 134 92 112" fill="none" stroke="#3a0710" stroke-width="4" stroke-linecap="round"/>
+      <path d="M66 122C66 138 84 138 82 120Z" fill="#ff5b7f"/>
+    </symbol>
+    <symbol id="elf-grin" viewBox="-6 -8 152 188">
+      <use href="#elf-body"/>
+      <circle cx="54" cy="93" r="5.5" fill="#3a0710"/><circle cx="88" cy="93" r="5.5" fill="#3a0710"/>
+      <path d="M46 86 60 82M82 82 96 86" stroke="#3a0710" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M48 112H92C90 130 80 134 70 134S50 130 48 112Z" fill="#3a0710"/>
+      <path d="M50 112H90V118H50Z" fill="#fff"/>
+    </symbol>
+
+    <symbol id="santa" viewBox="-6 -8 212 228">
+      <path d="M14 220C14 170 50 152 100 152S186 170 186 220Z" fill="#c40d25"/>
+      <circle cx="100" cy="98" r="52" fill="#f6bd98"/>
+      <path d="M46 72C46 28 84 4 142 10 164 14 176 34 178 56L152 62C148 50 144 44 138 42L154 72Z" fill="#c40d25"/>
+      <circle cx="168" cy="66" r="15" fill="#fff"/>
+      <rect x="38" y="60" width="124" height="24" rx="12" fill="#fff"/>
+      <path d="M44 92C34 150 64 194 100 200 136 194 166 150 156 92 148 112 130 116 100 114 70 116 52 112 44 92Z" fill="#fff"/>
+      <circle cx="80" cy="98" r="5.5" fill="#3a0710"/><circle cx="120" cy="98" r="5.5" fill="#3a0710"/>
+      <circle cx="66" cy="110" r="9" fill="#ff5b5b" opacity=".5"/><circle cx="134" cy="110" r="9" fill="#ff5b5b" opacity=".5"/>
+      <path d="M84 136Q100 158 116 136Z" fill="#3a0710"/>
+      <path d="M100 118C88 112 70 118 64 132 80 138 94 134 100 124 106 134 120 138 136 132 130 118 112 112 100 118Z" fill="#fff" stroke="#e5dfe0" stroke-width="2"/>
+      <circle cx="100" cy="112" r="9" fill="#e0503f"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="page">
+  <div class="rays" aria-hidden="true"></div>
+  <div class="lights" aria-hidden="true"></div>
+
+  <header>
+    <h1>Really Bad Christmas Crackers</h1>
+    <button id="sound" class="small-button" type="button" aria-pressed="true">Sound on</button>
+  </header>
+
+  <main>
+    <button id="cracker" class="cracker" type="button" aria-label="Pull the cracker">
+      <svg viewBox="0 0 800 260" aria-hidden="true">
+        <g class="half left"><use href="#half"/></g>
+        <g class="half right"><use href="#half" transform="translate(800) scale(-1 1)"/></g>
+        <g class="badge">
+          <path d="M400 26 418 52 445 36 450 67 481 65 472 95 501 107 480 130 501 153 472 165 481 195 450 193 445 224 418 208 400 234 382 208 355 224 350 193 319 195 328 165 299 153 320 130 299 107 328 95 319 65 350 67 355 36 382 52Z" fill="#fff"/>
+          <text x="400" y="138" text-anchor="middle">Pull</text>
+          <text x="400" y="180" text-anchor="middle">me!</text>
+        </g>
+      </svg>
+    </button>
+
+    <section id="slip" class="slip" aria-label="Your joke" hidden>
+      <h2 id="question" tabindex="-1"></h2>
+
+      <div id="waiting" class="waiting">
+        <p>Punchline in <span id="seconds">30</span></p>
+        <div class="cane" aria-hidden="true"><div id="cane-fill"></div></div>
+      </div>
+
+      <div aria-live="polite"><p id="punchline" class="punchline"></p></div>
+
+      <div id="after" class="after" hidden>
+        <fieldset>
+          <legend>How bad was that joke, out of 10?</legend>
+          <div id="scores" class="scores"></div>
+          <div class="ends" aria-hidden="true"><span>Nearly funny</span><span>Truly terrible</span></div>
+        </fieldset>
+        <p id="verdict" class="verdict" aria-live="polite">Only if you fancy it.</p>
+        <button id="again" class="again" type="button">Get another cracker</button>
+        <p class="next">Or wait. A new one turns up in <span id="next">1:30</span></p>
+      </div>
+    </section>
+    <noscript><p class="slip">These crackers need JavaScript to go bang. Please switch it on.</p></noscript>
+  </main>
+
+  <!-- Elves and Santa hide here. app.js decides who pops up. -->
+  <div class="cast" aria-hidden="true">
+    <div class="spot left" data-elf><p></p><svg class="hat-green"><use href="#elf-wink"/></svg></div>
+    <div class="spot right" data-elf><p></p><svg class="hat-blue"><use href="#elf-grin"/></svg></div>
+    <div class="spot side" data-elf><p></p><svg class="hat-pink"><use href="#elf-grin"/></svg></div>
+    <div class="spot top" data-elf><p></p><svg class="hat-green"><use href="#elf-wink"/></svg></div>
+    <div class="spot santa" id="santa-spot"><p></p><svg><use href="#santa"/></svg></div>
+  </div>
+
+  <footer>
+    <svg class="snow" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50C160 0 330 6 520 44S900 84 1200 22V160H0Z" fill="#fff"/></svg>
+    <p id="tally"></p>
+    <p>No names and no log-in. This device just remembers which jokes you've heard.</p>
+  </footer>
+</div>
+
+<script src="shared.js"></script>
+<script src="jokes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
